@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Symposium Registration Form</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>TECHNOVA 2026</h1>
+    <p class="subtitle">Symposium Registration Form</p>
+
+    <form>
+
+        <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name" required>
+        </div>
+
+        <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+        </div>
+
+        <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter your phone number" required>
+        </div>
+
+        <div class="form-group">
+            <label>College Name</label>
+            <input type="text" placeholder="Enter your college name" required>
+        </div>
+
+        <div class="form-group">
+            <label>Department</label>
+            <select required>
+                <option value="">Select Department</option>
+                <option>CSE</option>
+                <option>ECE</option>
+                <option>EEE</option>
+                <option>IT</option>
+                <option>Mechanical</option>
+                <option>Civil</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Year of Study</label>
+            <select required>
+                <option value="">Select Year</option>
+                <option>I Year</option>
+                <option>II Year</option>
+                <option>III Year</option>
+                <option>IV Year</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Gender</label>
+            <div class="radio-group">
+                <input type="radio" name="gender"> Male
+                <input type="radio" name="gender"> Female
+                <input type="radio" name="gender"> Other
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label>Events Interested</label>
+            <div class="checkbox-group">
+                <input type="checkbox"> Paper Presentation
+                <br>
+                <input type="checkbox"> Project Expo
+                <br>
+                <input type="checkbox"> Technical Quiz
+                <br>
+                <input type="checkbox"> Coding Contest
+                <br>
+                <input type="checkbox"> Debugging
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label>Why do you want to participate?</label>
+            <textarea rows="4" placeholder="Write here..."></textarea>
+        </div>
+
+        <button type="submit" class="btn">
+            Register Now
+        </button>
+
+    </form>
+
+    <!-- Resume Button -->
+    <br><br>
+    <a href="C:\Users\Welcome\OneDrive\Desktop\MERN\RESUME\index.html">
+        <button type="button" class="btn">
+            View My Resume
+        </button>
+    </a>
+
+</div>
+
+</body>
+</html>
